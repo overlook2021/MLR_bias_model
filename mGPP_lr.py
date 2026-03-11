@@ -447,3 +447,6 @@ def lr_each_year(year_begin, year_end, month_begin, month_end):
 
 lr_2015()
 #lr_each_year(2007, 2010, 3, 5)
+
+if __name__ == "__main__":
+    crossvalidation()
